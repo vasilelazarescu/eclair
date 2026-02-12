@@ -1,0 +1,135 @@
+categorie_service,service,zone_traitement,technologie,procedures_conexes,seances_recommandees,prix_1_seance_eur,prix_pack_3_eur,prix_pack_5_eur,source_principale,status,owner_tier,front_visible
+Épilation laser - Femme - Visage,Forfait Laser Lèvre + Menton x5,Visage,Alexandrite/Nd:YAG,Laser lèvre + menton (Femme),5,87,280,390,panel_fr_laser_clinic,actif,retention,oui
+Épilation laser - Femme - Visage,Forfait Laser Visage complet x5,Visage,Alexandrite/Nd:YAG,Laser visage complet (Femme),5,132,420,595,panel_fr_laser_clinic,actif,retention,oui
+Épilation laser - Femme - Visage,Laser Favoris (Femme),Visage,Alexandrite/Nd:YAG,Laser favoris (Femme),6,47,150,210,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Front (Femme),Visage,Alexandrite/Nd:YAG,Laser front (Femme),6,64,200,285,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Inter-sourcils (Femme),Visage,Alexandrite/Nd:YAG,Laser inter-sourcils (Femme),6,40,130,180,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Lèvre + Menton (Femme),Visage,Alexandrite/Nd:YAG,Laser lèvre + menton (Femme),6,87,280,390,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Lèvre supérieure (Femme),Visage,Alexandrite/Nd:YAG,Laser lèvre supérieure (Femme),6,47,150,210,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Menton (Femme),Visage,Alexandrite/Nd:YAG,Laser menton (Femme),6,47,150,210,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Nuque (Femme),Visage,Alexandrite/Nd:YAG,Laser nuque (Femme),6,64,200,285,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Ovale du visage (Femme),Visage,Alexandrite/Nd:YAG,Laser ovale du visage (Femme),6,58,185,260,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Pommettes (Femme),Visage,Alexandrite/Nd:YAG,Laser pommettes (Femme),6,58,185,260,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Sourcils (Femme),Visage,Alexandrite/Nd:YAG,Laser sourcils (Femme),6,46,150,210,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Tour de cou (Femme),Visage,Alexandrite/Nd:YAG,Laser tour de cou (Femme),6,58,185,260,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Visage,Laser Visage complet (Femme),Visage,Alexandrite/Nd:YAG,Laser visage complet (Femme),6,132,420,595,panel_fr_laser_clinic,actif,premium,oui
+,,,,,,,,,,,,
+Épilation laser - Femme - Corps,Forfait Laser 1/2 Jambes + Maillot + Aisselles x5,Corps,Alexandrite/Nd:YAG,Laser demi-jambes (Femme); Laser maillot échancré (Femme); Laser aisselles (Femme),5,274,875,1235,panel_fr_laser_clinic,actif,retention,oui
+Épilation laser - Femme - Corps,Forfait Laser Jambes + Maillot + Aisselles x5,Corps,Alexandrite/Nd:YAG,Laser jambes complètes (Femme); Laser maillot intégral (Femme); Laser aisselles (Femme),5,434,1390,1955,panel_fr_laser_clinic,actif,retention,oui
+Épilation laser - Femme - Corps,Forfait Laser Maillot + Aisselles x5,Corps,Alexandrite/Nd:YAG,Laser maillot échancré (Femme); Laser aisselles (Femme),5,116,370,520,panel_fr_laser_clinic,actif,retention,oui
+Épilation laser - Femme - Corps,Laser Aisselles (Femme),Corps,Alexandrite/Nd:YAG,Laser aisselles (Femme),6,58,185,260,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Avant-bras (Femme),Corps,Alexandrite/Nd:YAG,Laser avant-bras (Femme),6,104,335,470,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Bras complets (Femme),Corps,Alexandrite/Nd:YAG,Laser bras complets (Femme),6,190,610,855,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Bras supérieurs (Femme),Corps,Alexandrite/Nd:YAG,Laser bras supérieurs (Femme),6,104,335,470,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Demi-jambes (Femme),Corps,Alexandrite/Nd:YAG,Laser demi-jambes (Femme),6,90-170,260-480,480-700,panel_fr_multi,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Fesses (Femme),Corps,Alexandrite/Nd:YAG,Laser fesses (Femme),6,65-95,190-270,270-390,panel_fr_multi,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Jambes complètes (Femme),Corps,Alexandrite/Nd:YAG,Laser jambes complètes (Femme),6,150-319,420-930,930-1350,panel_fr_multi,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Ligne abdominale (Femme),Corps,Alexandrite/Nd:YAG,Laser ligne abdominale (Femme),6,35-45,95-130,130-190,panel_fr_multi,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Maillot brésilien (Femme),Corps,Alexandrite/Nd:YAG,Laser maillot brésilien (Femme),6,98,310,440,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Maillot classique (Femme),Corps,Alexandrite/Nd:YAG,Laser maillot classique (Femme),6,58,185,260,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Maillot intégral (Femme),Corps,Alexandrite/Nd:YAG,Laser maillot intégral (Femme),6,119,380,535,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Maillot échancré (Femme),Corps,Alexandrite/Nd:YAG,Laser maillot échancré (Femme),6,98,310,440,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser Mains/Doigts (Femme),Corps,Alexandrite/Nd:YAG,Laser mains/doigts (Femme),6,47,150,210,panel_fr_laser_clinic,actif,premium,oui
+Épilation laser - Femme - Corps,Laser SIF (Femme),Corps,Alexandrite/Nd:YAG,Laser SIF (Femme),6,47,150,210,panel_fr_laser_clinic,actif,premium,oui
+,,,,,,,,,,,,
+Épilation laser - Homme - Visage,Laser Barbe contour (Homme),Visage,Alexandrite/Nd:YAG,Laser ovale du visage (Homme),6,60-120,170-330,300-550,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Visage,Laser Favoris (Homme),Visage,Alexandrite/Nd:YAG,Laser favoris (Homme),6,45-100,130-280,220-470,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Visage,Laser Nuque (Homme),Visage,Alexandrite/Nd:YAG,Laser nuque (Homme),6,50-110,140-300,240-500,panel_fr_multi,actif,premium,oui
+,,,,,,,,,,,,
+Épilation laser - Homme - Corps,Laser Dos complet (Homme),Corps,Alexandrite/Nd:YAG,Laser dos complet (Homme),6,150-220,420-620,620-900,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser Maillot complet (Homme),Corps,Alexandrite/Nd:YAG,Laser maillot intégral (Homme),6,130-200,360-560,560-835,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser Maillot simple (Homme),Corps,Alexandrite/Nd:YAG,Laser maillot classique (Homme),6,70-120,200-340,340-520,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser SIF (Homme),Corps,Alexandrite/Nd:YAG,Laser SIF (Homme),6,70-90,200-260,260-390,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser Torse (Homme),Corps,Alexandrite/Nd:YAG,Laser torse (Homme),6,100-200,290-560,560-800,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser Ventre (Homme),Corps,Alexandrite/Nd:YAG,Laser ventre (Homme),6,90-170,250-470,470-700,panel_fr_multi,actif,premium,oui
+Épilation laser - Homme - Corps,Laser Épaules (Homme),Corps,Alexandrite/Nd:YAG,Laser épaules (Homme),6,70-120,200-340,340-500,panel_fr_multi,actif,premium,oui
+,,,,,,,,,,,,
+Épilation électrique - Femme - Visage,Blend 15 min - Visage (Femme),Visage,Blend,Blend 15 min - Visage (Femme),8,40-70,110-190,180-300,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Blend 30 min - Visage (Femme),Visage,Blend,Blend 30 min - Visage (Femme),8,70-115,200-330,340-510,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Thermolyse 15 min - Visage (Femme),Visage,Thermolyse,Thermolyse 15 min - Visage (Femme),8,35-65,100-180,165-280,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Thermolyse 30 min - Visage (Femme),Visage,Thermolyse,Thermolyse 30 min - Visage (Femme),8,65-105,190-300,320-470,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Électrolyse 10 min - Visage (Femme),Visage,Électrolyse,Électrolyse 10 min - Visage (Femme),8,25-45,70-125,110-190,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Électrolyse 15 min - Visage (Femme),Visage,Électrolyse,Électrolyse 15 min - Visage (Femme),8,35-60,95-165,155-260,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Électrolyse 20 min - Visage (Femme),Visage,Électrolyse,Électrolyse 20 min - Visage (Femme),8,45-75,125-210,205-330,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Visage,Électrolyse 30 min - Visage (Femme),Visage,Électrolyse,Électrolyse 30 min - Visage (Femme),8,65-100,185-280,310-440,panel_fr_multi,actif,core,oui
+,,,,,,,,,,,,
+Épilation électrique - Femme - Corps,Blend 15 min - Corps (Femme),Corps,Blend,Blend 15 min - Corps (Femme),8,40-70,110-190,180-300,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Blend 30 min - Corps (Femme),Corps,Blend,Blend 30 min - Corps (Femme),8,70-115,200-330,340-510,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Thermolyse 15 min - Corps (Femme),Corps,Thermolyse,Thermolyse 15 min - Corps (Femme),8,35-65,100-180,165-280,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Thermolyse 30 min - Corps (Femme),Corps,Thermolyse,Thermolyse 30 min - Corps (Femme),8,65-105,190-300,320-470,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Électrolyse 10 min - Corps (Femme),Corps,Électrolyse,Électrolyse 10 min - Corps (Femme),8,25-45,70-125,110-190,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Électrolyse 15 min - Corps (Femme),Corps,Électrolyse,Électrolyse 15 min - Corps (Femme),8,35-60,95-165,155-260,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Électrolyse 20 min - Corps (Femme),Corps,Électrolyse,Électrolyse 20 min - Corps (Femme),8,45-75,125-210,205-330,panel_fr_multi,actif,core,oui
+Épilation électrique - Femme - Corps,Électrolyse 30 min - Corps (Femme),Corps,Électrolyse,Électrolyse 30 min - Corps (Femme),8,65-100,185-280,310-440,panel_fr_multi,actif,core,oui
+,,,,,,,,,,,,
+Épilation électrique - Homme - Visage,Blend 15 min - Visage (Homme),Visage,Blend,Blend 15 min - Visage (Homme),8,40-70,110-190,180-300,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Blend 30 min - Visage (Homme),Visage,Blend,Blend 30 min - Visage (Homme),8,70-115,200-330,340-510,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Thermolyse 15 min - Visage (Homme),Visage,Thermolyse,Thermolyse 15 min - Visage (Homme),8,35-65,100-180,165-280,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Thermolyse 30 min - Visage (Homme),Visage,Thermolyse,Thermolyse 30 min - Visage (Homme),8,65-105,190-300,320-470,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Électrolyse 10 min - Visage (Homme),Visage,Électrolyse,Électrolyse 10 min - Visage (Homme),8,25-45,70-125,110-190,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Électrolyse 15 min - Visage (Homme),Visage,Électrolyse,Électrolyse 15 min - Visage (Homme),8,35-60,95-165,155-260,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Électrolyse 20 min - Visage (Homme),Visage,Électrolyse,Électrolyse 20 min - Visage (Homme),8,45-75,125-210,205-330,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Visage,Électrolyse 30 min - Visage (Homme),Visage,Électrolyse,Électrolyse 30 min - Visage (Homme),8,65-100,185-280,310-440,panel_fr_multi,actif,core,oui
+,,,,,,,,,,,,
+Épilation électrique - Homme - Corps,Blend 15 min - Corps (Homme),Corps,Blend,Blend 15 min - Corps (Homme),8,40-70,110-190,180-300,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Blend 30 min - Corps (Homme),Corps,Blend,Blend 30 min - Corps (Homme),8,70-115,200-330,340-510,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Thermolyse 15 min - Corps (Homme),Corps,Thermolyse,Thermolyse 15 min - Corps (Homme),8,35-65,100-180,165-280,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Thermolyse 30 min - Corps (Homme),Corps,Thermolyse,Thermolyse 30 min - Corps (Homme),8,65-105,190-300,320-470,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Électrolyse 10 min - Corps (Homme),Corps,Électrolyse,Électrolyse 10 min - Corps (Homme),8,25-45,70-125,110-190,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Électrolyse 15 min - Corps (Homme),Corps,Électrolyse,Électrolyse 15 min - Corps (Homme),8,35-60,95-165,155-260,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Électrolyse 20 min - Corps (Homme),Corps,Électrolyse,Électrolyse 20 min - Corps (Homme),8,45-75,125-210,205-330,panel_fr_multi,actif,core,oui
+Épilation électrique - Homme - Corps,Électrolyse 30 min - Corps (Homme),Corps,Électrolyse,Électrolyse 30 min - Corps (Homme),8,65-100,185-280,310-440,panel_fr_multi,actif,core,oui
+,,,,,,,,,,,,
+Consultation,Bilan minceur personnalisé,Corps,Bilan,Bilan minceur,1,30-60,,,panel_fr_multi,actif,core,oui
+Consultation,Consultation de suivi,Visage/Corps,Consultation,Consultation de suivi,1,20-50,,,panel_fr_multi,actif,entry,oui
+Consultation,Consultation esthétique initiale,Visage/Corps,Consultation,Consultation esthétique initiale; Diagnostic de peau avancé,1,30-70,,,panel_fr_multi,actif,entry,oui
+Consultation,Consultation épilation définitive,Visage/Corps,Consultation,Consultation épilation définitive,1,20-50,,,panel_fr_multi,actif,entry,oui
+,,,,,,,,,,,,
+Forfaits,Forfait anti-imperfections x3,Visage,Peeling + LED,Peeling AHA-BHA; LED thérapie bleue; Soin anti-imperfections,3,120-220,330-620,,panel_fr_multi,actif,retention,oui
+Forfaits,Forfait anti-âge x5,Visage,RF + soin,Radiofréquence visage; Soin anti-âge global,5,90-170,250-460,420-760,panel_fr_multi,actif,retention,oui
+Forfaits,Forfait jambes légères x5,Jambes,Pressothérapie + drainage,Pressothérapie 45 min; Drainage lymphatique manuel,5,45-95,150-330,240-520,panel_fr_multi,actif,retention,oui
+Forfaits,Forfait minceur x5,Corps,US + RF + pressothérapie,Cavitation ultrasonique; Radiofréquence corps; Pressothérapie 45 min,5,90-180,250-520,450-980,panel_fr_multi,actif,retention,oui
+Forfaits,Forfait éclat x3,Visage,Hydra + LED,Hydradermabrasion Signature; LED thérapie rouge,3,95-190,260-520,,panel_fr_multi,actif,retention,oui
+,,,,,,,,,,,,
+Maquillage,Cours auto-maquillage,Visage,Atelier,Cours auto-maquillage individuel,1,70-170,,,panel_fr_general,actif,core,oui
+Maquillage,Essai mariée,Visage,Make-up,Essai maquillage mariée,1,60-150,,,panel_fr_general,actif,core,oui
+Maquillage,Forfait mariée complet,Visage,Make-up,Essai maquillage mariée; Maquillage mariée jour J,1,120-280,,,panel_fr_general,actif,retention,oui
+Maquillage,Maquillage jour,Visage,Make-up,Maquillage jour,1,35-72,,,panel_fr_general,actif,core,oui
+Maquillage,Maquillage soirée,Visage,Make-up,Maquillage soirée,1,50-110,,,panel_fr_general,actif,core,oui
+Maquillage,Maquillage événement,Visage,Make-up,Maquillage événement,1,55-120,,,panel_fr_general,actif,core,oui
+Maquillage,Mariée jour J,Visage,Make-up,Maquillage mariée jour J,1,80-190,,,panel_fr_general,actif,core,oui
+,,,,,,,,,,,,
+Minceur,Radiofréquence corps,Corps,RF,Radiofréquence corps,5,70-130,200-360,320-620,panel_fr_multi,actif,core,oui
+,,,,,,,,,,,,
+Regard,Brow lift,Sourcils,Lamination,Brow lift,1,45-85,,,panel_fr_institut_chain,actif,core,oui
+Regard,Dépose extensions,Yeux,Dépose,Dépose extensions cils,1,20-45,,,panel_fr_independants,actif,core,oui
+Regard,Extensions cil à cil,Yeux,Extensions,Extensions cils cil à cil,1,70-145,,,panel_fr_independants,actif,core,oui
+Regard,Extensions mixte,Yeux,Extensions,Extensions cils mixte,1,80-160,,,panel_fr_independants,actif,core,oui
+Regard,Extensions volume russe,Yeux,Extensions,Extensions cils volume russe,1,90-190,,,panel_fr_independants,actif,core,oui
+Regard,Rehaussement + teinture,Yeux,Lash lift + tint,Rehaussement + teinture,1,60-95,,,panel_fr_institut_chain,actif,core,oui
+Regard,Rehaussement de cils,Yeux,Lash lift,Rehaussement de cils,1,50-80,,,panel_fr_institut_chain,actif,core,oui
+Regard,Teinture cils,Yeux,Teinture,Teinture cils,1,15-32,,,panel_fr_institut_chain,actif,core,oui
+Regard,Teinture sourcils,Sourcils,Teinture,Teinture sourcils,1,12-26,,,panel_fr_institut_chain,actif,core,oui
+,,,,,,,,,,,,
+Soin visage,Hydradermabrasion Deluxe,Visage,HydraFacial + booster,Hydradermabrasion Deluxe,1,190-260,,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Hydradermabrasion Deluxe x3,Visage,HydraFacial + booster,Hydradermabrasion Deluxe,3,190-260,540-690,,panel_fr_med_esthetique,actif,retention,oui
+Soin visage,Hydradermabrasion Platinum,Visage,HydraFacial complet,Hydradermabrasion Platinum,1,240-330,,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Hydradermabrasion Platinum x3,Visage,HydraFacial complet,Hydradermabrasion Platinum,3,240-330,680-900,,panel_fr_med_esthetique,actif,retention,oui
+Soin visage,Hydradermabrasion Signature,Visage,HydraFacial,Hydradermabrasion Signature,1,150-210,,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Hydradermabrasion Signature x3,Visage,HydraFacial,Hydradermabrasion Signature,3,150-210,420-560,,panel_fr_med_esthetique,actif,retention,oui
+Soin visage,IPL anti-taches,Visage,IPL,IPL taches pigmentaires visage,4,130-240,360-660,,panel_fr_laser_clinic,actif,core,oui
+Soin visage,IPL photo-rajeunissement,Visage,IPL,Photo-rajeunissement IPL visage,4,120-230,330-620,,panel_fr_laser_clinic,actif,core,oui
+Soin visage,IPL rougeurs,Visage,IPL,IPL rougeurs diffuses,4,130-240,360-660,,panel_fr_laser_clinic,actif,core,oui
+Soin visage,Microneedling + LED,Visage,Dermapen + LED,Microneedling + LED combo,3,180-270,510-780,,panel_fr_multi,actif,premium,oui
+Soin visage,Microneedling anti-cicatrices,Visage,Dermapen,Microneedling anti-cicatrices,4,170-260,480-750,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Microneedling anti-âge,Visage,Dermapen + actifs,Microneedling anti-âge,3,160-250,450-720,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Microneedling contour yeux,Contour yeux,Dermapen,Microneedling contour yeux,3,120-190,330-510,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Microneedling visage,Visage,Dermapen,Microneedling visage,3,140-230,390-630,,panel_fr_med_esthetique,actif,premium,oui
+Soin visage,Peeling + LED,Visage,Peeling + LED,Peeling + LED combo,3,110-190,300-540,,panel_fr_multi,actif,core,oui
+Soin visage,Peeling anti-imperfections,Visage,AHA-BHA,Peeling AHA-BHA,3,90-170,250-480,,panel_fr_general,actif,core,oui
+Soin visage,Peeling anti-taches,Visage,AHA + dépigmentant,Peeling anti-taches,3,100-180,280-510,,panel_fr_general,actif,core,oui
+Soin visage,Peeling éclat 45,Visage,AHA,Peeling superficiel AHA,1,80-150,,,panel_fr_general,actif,core,oui
+Soin visage,Radiofréquence visage,Visage,RF,Radiofréquence visage,4,90-170,250-460,,panel_fr_general,actif,core,oui
+Soin visage,Radiofréquence visage + cou,Visage/Cou,RF,Radiofréquence visage + cou,4,110-190,300-520,,panel_fr_general,actif,core,oui
+Soin visage,Traitement acné classique,Visage,AHA-BHA + LED,Peeling AHA-BHA; Soin anti-imperfections; LED thérapie bleue,3,95-170,270-480,,panel_fr_multi,actif,core,oui
+Soin visage,Traitement acné intensif,Visage,Dermapen + LED,Microneedling anti-cicatrices; Soin anti-imperfections; LED thérapie bleue,3,130-240,390-720,,panel_fr_multi,actif,core,oui
